@@ -1,0 +1,288 @@
+:root {
+	/* Typography */
+	--font-headline: 'Manrope', 'Pretendard Variable', Pretendard, sans-serif;
+	--font-body: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+	--font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+	/* Motion */
+	--ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+	--duration-fast: 140ms;
+	--duration-normal: 220ms;
+
+	/* Radius Scale */
+	--radius-sm: 6px;
+	--radius-md: 10px;
+	--radius-lg: 16px;
+	--radius-pill: 999px;
+
+	/* Calibrated Pastel Swatches */
+	--pastel-sky: #8ecae6;
+	--pastel-mint: #95d5b2;
+	--pastel-lavender: #bdb2ff;
+	--pastel-peach: #ffcdb2;
+	--pastel-rose: #ffafcc;
+
+	/* Semantic Status */
+	--status-danger: #d9536f;
+}
+
+/* =========================================
+   1. LIGHT THEME (Neutral Default + Cool/Warm)
+   ========================================= */
+:root[data-theme='light'],
+:root[data-theme='light'][data-neutral='neutral'] {
+	color-scheme: light;
+
+	--bg-canvas: #efefef;
+	--bg-surface: #ffffff;
+	--bg-subtle: #f5f5f5;
+	--bg-hover: #eaeaea;
+
+	--border-hairline: rgba(20, 20, 20, 0.09);
+	--border-strong: rgba(20, 20, 20, 0.22);
+
+	--text-primary: #171717;
+	--text-secondary: #525252;
+	--text-muted: #858585;
+
+	--inverted-bg: #1c1c1c;
+	--inverted-fg: #fafafa;
+}
+
+:root[data-theme='light'][data-neutral='cool'] {
+	--bg-canvas: #eef1f5;
+	--bg-surface: #ffffff;
+	--bg-subtle: #f4f6fa;
+	--bg-hover: #e8ecf3;
+
+	--border-hairline: rgba(18, 24, 36, 0.09);
+	--border-strong: rgba(18, 24, 36, 0.22);
+
+	--text-primary: #141820;
+	--text-secondary: #4e586b;
+	--text-muted: #828d9e;
+
+	--inverted-bg: #181d27;
+	--inverted-fg: #f8fafc;
+}
+
+:root[data-theme='light'][data-neutral='warm'] {
+	--bg-canvas: #efeee9;
+	--bg-surface: #fbfaf7;
+	--bg-subtle: #f4f2ec;
+	--bg-hover: #e9e6de;
+
+	--border-hairline: rgba(38, 35, 30, 0.09);
+	--border-strong: rgba(38, 35, 30, 0.22);
+
+	--text-primary: #1f1d1a;
+	--text-secondary: #59554d;
+	--text-muted: #8a857b;
+
+	--inverted-bg: #24211d;
+	--inverted-fg: #faf9f5;
+}
+
+/* =========================================
+   2. DARK THEME (Neutral Default + Cool/Warm)
+   ========================================= */
+:root[data-theme='dark'],
+:root[data-theme='dark'][data-neutral='neutral'] {
+	color-scheme: dark;
+
+	--bg-canvas: #0e0e0e;
+	--bg-surface: #161616;
+	--bg-subtle: #1f1f1f;
+	--bg-hover: #282828;
+
+	--border-hairline: rgba(240, 240, 240, 0.09);
+	--border-strong: rgba(240, 240, 240, 0.22);
+
+	--text-primary: #f2f2f2;
+	--text-secondary: #a3a3a3;
+	--text-muted: #6b6b6b;
+
+	--inverted-bg: #f2f2f2;
+	--inverted-fg: #0e0e0e;
+}
+
+:root[data-theme='dark'][data-neutral='cool'] {
+	--bg-canvas: #0c0e13;
+	--bg-surface: #14171f;
+	--bg-subtle: #1b202b;
+	--bg-hover: #232937;
+
+	--border-hairline: rgba(218, 226, 242, 0.09);
+	--border-strong: rgba(218, 226, 242, 0.22);
+
+	--text-primary: #eef2f8;
+	--text-secondary: #98a3b5;
+	--text-muted: #606b7d;
+
+	--inverted-bg: #eef2f8;
+	--inverted-fg: #0c0e13;
+}
+
+:root[data-theme='dark'][data-neutral='warm'] {
+	--bg-canvas: #121110;
+	--bg-surface: #1a1917;
+	--bg-subtle: #23211e;
+	--bg-hover: #2c2a26;
+
+	--border-hairline: rgba(238, 234, 224, 0.09);
+	--border-strong: rgba(238, 234, 224, 0.22);
+
+	--text-primary: #f2f0eb;
+	--text-secondary: #a8a398;
+	--text-muted: #706b62;
+
+	--inverted-bg: #f2f0eb;
+	--inverted-fg: #121110;
+}
+
+/* =========================================
+   3. PASTEL PALETTE SLOTS (Adaptable per Project)
+   ========================================= */
+:root[data-palette='sky'] {
+	--primary-fill: #84c5e6;
+	--primary-fg: #101720;
+	--primary-tint: rgba(132, 197, 230, 0.18);
+	--primary-ink: #276e94;
+
+	--secondary-fill: #bdb2ff;
+	--secondary-fg: #161326;
+	--secondary-tint: rgba(189, 178, 255, 0.18);
+}
+:root[data-theme='dark'][data-palette='sky'] {
+	--primary-fill: #8ecae6;
+	--primary-fg: #0c121a;
+	--primary-tint: rgba(142, 202, 230, 0.16);
+	--primary-ink: #8ecae6;
+
+	--secondary-fill: #bdb2ff;
+	--secondary-fg: #120f21;
+	--secondary-tint: rgba(189, 178, 255, 0.16);
+}
+
+:root[data-palette='mint'] {
+	--primary-fill: #87cfa9;
+	--primary-fg: #0f1c15;
+	--primary-tint: rgba(135, 207, 169, 0.2);
+	--primary-ink: #24734d;
+
+	--secondary-fill: #8ecae6;
+	--secondary-fg: #101720;
+	--secondary-tint: rgba(142, 202, 230, 0.18);
+}
+:root[data-theme='dark'][data-palette='mint'] {
+	--primary-fill: #95d5b2;
+	--primary-fg: #0c1711;
+	--primary-tint: rgba(149, 213, 178, 0.16);
+	--primary-ink: #95d5b2;
+
+	--secondary-fill: #8ecae6;
+	--secondary-fg: #0c121a;
+	--secondary-tint: rgba(142, 202, 230, 0.16);
+}
+
+:root[data-palette='lavender'] {
+	--primary-fill: #b4a7fa;
+	--primary-fg: #141026;
+	--primary-tint: rgba(180, 167, 250, 0.2);
+	--primary-ink: #5343b5;
+
+	--secondary-fill: #ffafcc;
+	--secondary-fg: #241018;
+	--secondary-tint: rgba(255, 175, 204, 0.2);
+}
+:root[data-theme='dark'][data-palette='lavender'] {
+	--primary-fill: #bdb2ff;
+	--primary-fg: #110d21;
+	--primary-tint: rgba(189, 178, 255, 0.16);
+	--primary-ink: #bdb2ff;
+
+	--secondary-fill: #ffafcc;
+	--secondary-fg: #1f0d14;
+	--secondary-tint: rgba(255, 175, 204, 0.16);
+}
+
+:root[data-palette='peach'] {
+	--primary-fill: #f5bfa2;
+	--primary-fg: #24140c;
+	--primary-tint: rgba(245, 191, 162, 0.22);
+	--primary-ink: #9c502a;
+
+	--secondary-fill: #95d5b2;
+	--secondary-fg: #0f1c15;
+	--secondary-tint: rgba(149, 213, 178, 0.2);
+}
+:root[data-theme='dark'][data-palette='peach'] {
+	--primary-fill: #ffcdb2;
+	--primary-fg: #1f110a;
+	--primary-tint: rgba(255, 205, 178, 0.16);
+	--primary-ink: #ffcdb2;
+
+	--secondary-fill: #95d5b2;
+	--secondary-fg: #0c1711;
+	--secondary-tint: rgba(149, 213, 178, 0.16);
+}
+
+:root[data-palette='rose'] {
+	--primary-fill: #f5a3c2;
+	--primary-fg: #240f17;
+	--primary-tint: rgba(245, 163, 194, 0.22);
+	--primary-ink: #9e3860;
+
+	--secondary-fill: #bdb2ff;
+	--secondary-fg: #141026;
+	--secondary-tint: rgba(189, 178, 255, 0.2);
+}
+:root[data-theme='dark'][data-palette='rose'] {
+	--primary-fill: #ffafcc;
+	--primary-fg: #1f0c14;
+	--primary-tint: rgba(255, 175, 204, 0.16);
+	--primary-ink: #ffafcc;
+
+	--secondary-fill: #bdb2ff;
+	--secondary-fg: #110d21;
+	--secondary-tint: rgba(189, 178, 255, 0.16);
+}
+
+/* =========================================
+   4. BASE RESET & TYPOGRAPHY HELPERS
+   ========================================= */
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+	background-color: var(--bg-canvas);
+	color: var(--text-primary);
+	font-family: var(--font-body);
+	font-feature-settings: 'ss05' 1;
+	font-size: 15px;
+	letter-spacing: -0.015em;
+	line-height: 1.55;
+	-webkit-font-smoothing: antialiased;
+	transition:
+		background-color var(--duration-normal) var(--ease-out),
+		color var(--duration-normal) var(--ease-out);
+}
+
+h1,
+h2,
+h3,
+.headline {
+	font-family: var(--font-headline);
+	letter-spacing: -0.03em;
+}
+
+.tabular {
+	font-family: var(--font-mono);
+	font-variant-numeric: tabular-nums;
+}

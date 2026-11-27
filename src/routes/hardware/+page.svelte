@@ -50,6 +50,19 @@
 
 <svelte:head>
 	<title>Hardware | imphoto.dev</title>
+	<meta
+		name="description"
+		content="개발과 창작을 함께하는 imphoto.dev의 하드웨어 라인업입니다."
+	/>
+	<link rel="canonical" href="https://imphoto.dev/hardware" />
+	<meta property="og:type" content="website" />
+	<meta property="og:site_name" content="imphoto.dev" />
+	<meta property="og:title" content="Hardware | imphoto.dev" />
+	<meta
+		property="og:description"
+		content="개발과 창작을 함께하는 imphoto.dev의 하드웨어 라인업입니다."
+	/>
+	<meta property="og:url" content="https://imphoto.dev/hardware" />
 </svelte:head>
 
 <div class="hardware-shell">

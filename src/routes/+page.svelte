@@ -6,6 +6,19 @@
 
 <svelte:head>
 	<title>imphoto.dev | Workspace</title>
+	<meta
+		name="description"
+		content="개발과 창작, 그리고 실험적인 웹 프로젝트를 만들어가는 개인 워크스페이스 imphoto.dev입니다."
+	/>
+	<link rel="canonical" href="https://imphoto.dev/" />
+	<meta property="og:type" content="website" />
+	<meta property="og:site_name" content="imphoto.dev" />
+	<meta property="og:title" content="imphoto.dev | Workspace" />
+	<meta
+		property="og:description"
+		content="개발과 창작, 그리고 실험적인 웹 프로젝트를 만들어가는 개인 워크스페이스 imphoto.dev입니다."
+	/>
+	<meta property="og:url" content="https://imphoto.dev/" />
 </svelte:head>
 
 <div class="home-shell">

@@ -37,6 +37,19 @@ export const featuredProjects: ProjectItem[] = [
 			label: '운영진 포털',
 			href: 'https://stamp-test.imphoto.dev/portal.html'
 		}
+	},
+	{
+		id: 'hoyo-quiz',
+		status: 'LIVE',
+		category: 'QUIZ',
+		title: 'HoYo Quiz',
+		description:
+			'원신, 붕괴: 스타레일, 젠레스 존 제로 플레이어블 캐릭터 도감 맞추기 퀴즈입니다. 실루엣 및 블라인드 모드를 지원합니다.',
+		tags: ['원신', '붕괴: 스타레일', '젠레스 존 제로', '실루엣 모드'],
+		primaryAction: {
+			label: '퀴즈 시작하기',
+			href: 'https://quiz.imphoto.dev'
+		}
 	}
 ];
 
